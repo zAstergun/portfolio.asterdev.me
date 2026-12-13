@@ -1,51 +1,14 @@
 {
-  "updatedAt": "2026-12-06T11:01:22.913Z",
+  "updatedAt": "2026-12-13T16:45:59.836Z",
   "username": "zAstergun",
   "name": "Douglas Luiz",
   "avatarUrl": "https://avatars.githubusercontent.com/u/73000882?u=4179f91780c8be47185b960c1b080da00bb9f509&v=4",
   "publicRepos": 17,
   "followers": 18,
-  "totalContributions": 2582,
-  "currentStreak": 166,
-  "longestStreak": 166,
+  "totalContributions": 2709,
+  "currentStreak": 173,
+  "longestStreak": 173,
   "weeks": [
-    [
-      {
-        "date": "2025-12-07",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-11",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-12",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0,
-        "level": 0
-      }
-    ],
     [
       {
         "date": "2025-12-14",
@@ -1412,7 +1375,7 @@
       {
         "date": "2026-08-29",
         "count": 19,
-        "level": 3
+        "level": 2
       }
     ],
     [
@@ -1429,7 +1392,7 @@
       {
         "date": "2026-09-01",
         "count": 19,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-09-02",
@@ -1883,7 +1846,7 @@
       {
         "date": "2026-11-26",
         "count": 19,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-11-27",
@@ -1936,8 +1899,45 @@
     [
       {
         "date": "2026-12-06",
-        "count": 5,
-        "level": 1
+        "count": 14,
+        "level": 2
+      },
+      {
+        "date": "2026-12-07",
+        "count": 38,
+        "level": 4
+      },
+      {
+        "date": "2026-12-08",
+        "count": 16,
+        "level": 2
+      },
+      {
+        "date": "2026-12-09",
+        "count": 11,
+        "level": 2
+      },
+      {
+        "date": "2026-12-10",
+        "count": 12,
+        "level": 2
+      },
+      {
+        "date": "2026-12-11",
+        "count": 13,
+        "level": 2
+      },
+      {
+        "date": "2026-12-12",
+        "count": 12,
+        "level": 2
+      }
+    ],
+    [
+      {
+        "date": "2026-12-13",
+        "count": 16,
+        "level": 2
       }
     ]
   ]
