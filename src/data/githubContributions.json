@@ -1,51 +1,14 @@
 {
-  "updatedAt": "2026-12-20T08:48:00.866Z",
+  "updatedAt": "2026-12-27T09:33:54.337Z",
   "username": "zAstergun",
   "name": "Douglas Luiz",
   "avatarUrl": "https://avatars.githubusercontent.com/u/73000882?u=4179f91780c8be47185b960c1b080da00bb9f509&v=4",
   "publicRepos": 17,
-  "followers": 18,
-  "totalContributions": 2782,
-  "currentStreak": 180,
-  "longestStreak": 180,
+  "followers": 20,
+  "totalContributions": 2848,
+  "currentStreak": 187,
+  "longestStreak": 187,
   "weeks": [
-    [
-      {
-        "date": "2025-12-21",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-22",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-23",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-24",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-25",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-26",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-27",
-        "count": 0,
-        "level": 0
-      }
-    ],
     [
       {
         "date": "2025-12-28",
@@ -1936,7 +1899,44 @@
     [
       {
         "date": "2026-12-20",
-        "count": 3,
+        "count": 12,
+        "level": 2
+      },
+      {
+        "date": "2026-12-21",
+        "count": 9,
+        "level": 1
+      },
+      {
+        "date": "2026-12-22",
+        "count": 9,
+        "level": 1
+      },
+      {
+        "date": "2026-12-23",
+        "count": 10,
+        "level": 2
+      },
+      {
+        "date": "2026-12-24",
+        "count": 9,
+        "level": 1
+      },
+      {
+        "date": "2026-12-25",
+        "count": 7,
+        "level": 1
+      },
+      {
+        "date": "2026-12-26",
+        "count": 11,
+        "level": 2
+      }
+    ],
+    [
+      {
+        "date": "2026-12-27",
+        "count": 2,
         "level": 1
       }
     ]
